@@ -5,6 +5,7 @@ A simple MNIST project using **PyTorch** and **Jupyter Notebooks**.
 ## 📁 Repository Structure
 *   `model_trainning_and_testing.ipynb`: The notebook containing the model architecture, training loop, and evaluation test accuracy.
 *   `model_prediction.ipynb`: The notebook containing the model architecture and model prediction.
+*   `model_wrong_prediction_identifying.ipynb`: The notebook containing all wrong predictions of model.
 *   `requirements.txt`: List of Python dependencies required to run the project.
 
 ## 🚀 Getting Started
